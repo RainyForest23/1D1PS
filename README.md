@@ -3,20 +3,20 @@
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Array
-|  |
-| ------- |
-| [0066-plus-one](https://github.com/RainyForest23/1D1PS-cpp/tree/master/0066-plus-one) |
-| [0217-contains-duplicate](https://github.com/RainyForest23/1D1PS-cpp/tree/master/0217-contains-duplicate) |
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0066-plus-one](https://github.com/RainyForest23/1D1PS/tree/main/LeetCode/Easy/0066-plus-one/) | Easy |
+| [0217-contains-duplicate](https://github.com/RainyForest23/1D1PS/tree/main/LeetCode/Easy/0217-contains-duplicate/) | Easy |
 ## Math
-|  |
-| ------- |
-| [0066-plus-one](https://github.com/RainyForest23/1D1PS-cpp/tree/master/0066-plus-one) |
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0066-plus-one](https://github.com/RainyForest23/1D1PS/tree/main/LeetCode/Easy/0066-plus-one/) | Easy |
 ## Hash Table
-|  |
-| ------- |
-| [0217-contains-duplicate](https://github.com/RainyForest23/1D1PS-cpp/tree/master/0217-contains-duplicate) |
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0217-contains-duplicate](https://github.com/RainyForest23/1D1PS/tree/main/LeetCode/Easy/0217-contains-duplicate/) | Easy |
 ## Sorting
-|  |
-| ------- |
-| [0217-contains-duplicate](https://github.com/RainyForest23/1D1PS-cpp/tree/master/0217-contains-duplicate) |
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0217-contains-duplicate](https://github.com/RainyForest23/1D1PS/tree/main/LeetCode/Easy/0217-contains-duplicate/) | Easy |
 <!---LeetCode Topics End-->
