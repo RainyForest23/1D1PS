@@ -1,4 +1,4 @@
-# 1D1PS-cpp
+# 1D1PS
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
