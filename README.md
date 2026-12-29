@@ -7,16 +7,28 @@
 | ------- | ------- |
 | [0066-plus-one](https://github.com/RainyForest23/1D1PS/tree/main/LeetCode/Easy/0066-plus-one/) | Easy |
 | [0217-contains-duplicate](https://github.com/RainyForest23/1D1PS/tree/main/LeetCode/Easy/0217-contains-duplicate/) | Easy |
+| [0268-missing-number](https://github.com/RainyForest23/1D1PS/tree/main/Python3/Easy/0268-missing-number/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0066-plus-one](https://github.com/RainyForest23/1D1PS/tree/main/LeetCode/Easy/0066-plus-one/) | Easy |
+| [0268-missing-number](https://github.com/RainyForest23/1D1PS/tree/main/Python3/Easy/0268-missing-number/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0217-contains-duplicate](https://github.com/RainyForest23/1D1PS/tree/main/LeetCode/Easy/0217-contains-duplicate/) | Easy |
+| [0268-missing-number](https://github.com/RainyForest23/1D1PS/tree/main/Python3/Easy/0268-missing-number/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0217-contains-duplicate](https://github.com/RainyForest23/1D1PS/tree/main/LeetCode/Easy/0217-contains-duplicate/) | Easy |
+| [0268-missing-number](https://github.com/RainyForest23/1D1PS/tree/main/Python3/Easy/0268-missing-number/) | Easy |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0268-missing-number](https://github.com/RainyForest23/1D1PS/tree/main/Python3/Easy/0268-missing-number/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0268-missing-number](https://github.com/RainyForest23/1D1PS/tree/main/Python3/Easy/0268-missing-number/) | Easy |
 <!---LeetCode Topics End-->
