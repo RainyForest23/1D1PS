@@ -5,6 +5,7 @@
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/RainyForest23/1D1PS/tree/main/Python/Easy/0001-two-sum/) | Easy |
 | [0066-plus-one](https://github.com/RainyForest23/1D1PS/tree/main/LeetCode/Easy/0066-plus-one/) | Easy |
 | [0217-contains-duplicate](https://github.com/RainyForest23/1D1PS/tree/main/LeetCode/Easy/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/RainyForest23/1D1PS/tree/main/Python3/Easy/0268-missing-number/) | Easy |
@@ -17,6 +18,7 @@
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/RainyForest23/1D1PS/tree/main/Python/Easy/0001-two-sum/) | Easy |
 | [0217-contains-duplicate](https://github.com/RainyForest23/1D1PS/tree/main/LeetCode/Easy/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/RainyForest23/1D1PS/tree/main/Python3/Easy/0268-missing-number/) | Easy |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/RainyForest23/1D1PS/tree/main/Python3/Easy/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
