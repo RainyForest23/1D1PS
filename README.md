@@ -10,6 +10,7 @@
 | [0217-contains-duplicate](https://github.com/RainyForest23/1D1PS/tree/main/LeetCode/Easy/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/RainyForest23/1D1PS/tree/main/Python3/Easy/0268-missing-number/) | Easy |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/RainyForest23/1D1PS/tree/main/Python3/Easy/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/RainyForest23/1D1PS/tree/main/Python3/Easy/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -22,11 +23,13 @@
 | [0217-contains-duplicate](https://github.com/RainyForest23/1D1PS/tree/main/LeetCode/Easy/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/RainyForest23/1D1PS/tree/main/Python3/Easy/0268-missing-number/) | Easy |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/RainyForest23/1D1PS/tree/main/Python3/Easy/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/RainyForest23/1D1PS/tree/main/Python3/Easy/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0217-contains-duplicate](https://github.com/RainyForest23/1D1PS/tree/main/LeetCode/Easy/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/RainyForest23/1D1PS/tree/main/Python3/Easy/0268-missing-number/) | Easy |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/RainyForest23/1D1PS/tree/main/Python3/Easy/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -35,4 +38,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0268-missing-number](https://github.com/RainyForest23/1D1PS/tree/main/Python3/Easy/0268-missing-number/) | Easy |
+## Counting Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/RainyForest23/1D1PS/tree/main/Python3/Easy/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 <!---LeetCode Topics End-->
